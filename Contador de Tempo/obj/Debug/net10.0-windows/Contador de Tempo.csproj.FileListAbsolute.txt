@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\bin\Debug\net10.0-windows\Contador de Tempo.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\bin\Debug\net10.0-windows\Contador de Tempo.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\bin\Debug\net10.0-windows\Contador de Tempo.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\bin\Debug\net10.0-windows\Contador de Tempo.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\bin\Debug\net10.0-windows\Contador de Tempo.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\refint\Contador de Tempo.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\Contador de Tempo.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Tempo\obj\Debug\net10.0-windows\ref\Contador de Tempo.dll
